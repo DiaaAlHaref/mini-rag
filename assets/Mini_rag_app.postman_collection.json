@@ -1,0 +1,19 @@
+{
+	"info": {
+		"_postman_id": "4d316aaf-473d-425a-9827-615cab0bcbe5",
+		"name": "Mini_rag_app",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "60732530",
+		"_collection_link": "https://diaaharef94-6877349.postman.co/workspace/Diaa-Nour's-Workspace~442ebb14-1150-4be8-8d56-7a9e86ec7bb2/collection/60732530-4d316aaf-473d-425a-9827-615cab0bcbe5?action=share&source=collection_link&creator=60732530"
+	},
+	"item": [
+		{
+			"name": "welcome-request",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		}
+	]
+}
