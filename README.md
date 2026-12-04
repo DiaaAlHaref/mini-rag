@@ -20,3 +20,9 @@ $ conda create -n mini-rag-app python=3.14
 ```bash
 $ conda activate mini-rag
 ```
+
+4) Install fastapi
+
+5) Install uvicorn
+
+6) Install python multipart
